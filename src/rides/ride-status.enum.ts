@@ -1,0 +1,6 @@
+export enum RideStatus {
+  REQUESTED = 'REQUESTED',
+  SEARCHING = 'SEARCHING',
+  ASSIGNED = 'ASSIGNED',
+  TIMEOUT = 'TIMEOUT',
+}
